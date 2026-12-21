@@ -1,0 +1,88 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        h1{
+            text-align: center;
+            background-color: grey;
+            color: black;
+        }
+
+        fieldset{
+            width: 500px;
+            margin: auto;
+            text-align: center;
+            border: 2px solid navy;
+            border-radius: 10px;
+            background-color: white;
+            padding: 20px;
+        }
+
+        input{
+            height: 20px;
+            width: 300px;
+            border-radius: 5px;
+            background-color: beige;
+            color: black;
+        }
+
+        label{
+            font-size: 16px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="">
+        <fieldset>
+
+            <label for="fn">Enter First Name</label><br>
+            <input type="text" id="fn" placeholder="Enter" required><br><br>
+
+            <label for="ln">Enter Last Name</label><br>
+            <input type="text" id="ln" placeholder="Enter" required><br><br>
+
+            <label for="roll">Roll Number</label><br>
+            <input type="text" id="roll" placeholder="Enter Roll Number" required><br><br>
+
+            <label for="email">Email</label><br>
+            <input type="email" id="email" placeholder="Email" required><br><br>
+
+            <label for="phone">Phone Number</label><br>
+            <input type="number" id="phone" placeholder="Number"><br><br>
+
+            <label for="password">Password</label><br>
+            <input type="password" id="password" placeholder="Password" required><br><br>
+
+            <label for="dob">Date Of Birth</label><br>
+            <input type="date" id="dob"><br><br>
+
+            <label for="dept">Department</label><br>
+            <select id="dept">
+                <option>Select Department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>IT</option>
+                <option>Data Science</option>
+                <option>Civil</option>
+            </select><br><br>
+
+            <input type="submit" value="Submit"><br> <br>
+            <input type="reset" value="Reset">
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
+```

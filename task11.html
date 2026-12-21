@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CAMU</title>
+
+    <style>
+        body {
+            background-color: #EAF0F8;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: navy;
+            text-align: center;
+            font-size: 30px;
+        }
+
+        fieldset {
+            width: 350px;
+            margin: auto;
+            text-align: center;
+            border: 2px solid navy;
+            border-radius: 10px;
+            background-color: white;
+            padding: 20px;
+        }
+
+        label {
+            color: navy;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        input {
+            height: 35px;
+            width: 280px;
+            font-size: 15px;
+            border-radius: 5px;
+            border: 1px solid gray;
+            padding: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: navy;
+            color: white;
+            width: 295px;
+            cursor: pointer;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>MY CAMU LOGIN PAGE</h1>
+
+    <form>
+        <fieldset>
+
+            <h2>Welcome Back!</h2>
+
+            <label for="un">Username</label><br><br>
+            <input type="text" id="un" placeholder="Enter username" required>
+            <br><br>
+
+            <label for="ps">Password</label><br><br>
+            <input type="password" id="ps" 
+            placeholder="Enter password"
+            required>
+            <br><br>
+
+            <input type="submit" value="Login">
+
+        </fieldset>
+
+        <p>---------------- OR ----------------</p>
+
+        <fieldset>
+            <input type="button" value="Continue with Google">
+            <br><br>
+            <input type="button" value="Continue with Microsoft">
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
